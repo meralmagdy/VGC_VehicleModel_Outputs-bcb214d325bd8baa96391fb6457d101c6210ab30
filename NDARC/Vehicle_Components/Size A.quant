@@ -1,0 +1,11 @@
+title = 'Electric sizing',
+FIX_DGW = 0,
+FIX_WE = 0, !2 for exploration; set fraction in aircraft 
+SET_limit_ds = 8*'Preq','Preq', 'input', 'input',
+SET_rotor = 8*'radius+vtip+CWs','radius+vtip+CWs',
+SET_tank = 2*'miss',
+SET_wing = 'WL+aspect',
+SET_SDGW = 'f(DGW)',
+SET_WMTO = 'f(DGW)',
+SIZE_perf = 11*'engine',
+SIZE_engine = 10*'none','engine',

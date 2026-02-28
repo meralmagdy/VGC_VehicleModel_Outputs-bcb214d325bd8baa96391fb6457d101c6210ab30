@@ -1,0 +1,10 @@
+! ##############################################################################
+! ORR-Drive-08 [Linked from Copy of MWL-Drive-01]
+! Created: 10:52:34 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='ORR Propulsion (#8)',
+     !          coll  latcyc lngcyc pedal  flap elevator aileron rudder pusher   hoverp gen amp
+     !          +up   +right +fwd   +noseR +dn  +noseUp  +right  +noseR +fwd     +up 
+     T_DN(1,1)= 100., -100., +100.,  +50.,  0.,      0.,     0.,    0.,    0.,      0.,     0.,   ! helicopter

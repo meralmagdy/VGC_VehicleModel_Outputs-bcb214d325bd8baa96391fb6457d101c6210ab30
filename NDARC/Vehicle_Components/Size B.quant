@@ -1,0 +1,11 @@
+! #########################################
+! No Sizing
+! Created 1/22/2026
+! #########################################
+ 
+title = "NoSize",
+FIX_DGW = 1,
+FIX_WE = 1,
+SET_tank = 'input','input',
+SET_SDGW = 'input',
+SET_WMTO = 'input',

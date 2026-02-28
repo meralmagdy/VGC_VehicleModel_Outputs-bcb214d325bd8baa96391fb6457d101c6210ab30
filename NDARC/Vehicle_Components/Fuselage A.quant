@@ -1,0 +1,19 @@
+     title='Lift+Cruise Fuselage',
+     SET_length=1,SET_nose=1,SET_aft=1,
+     Length_fus=29.93, Length_nose=0.,Length_aft=0., !See liftcruise_v0.vsp3
+        fRef_fus=0.3,Width_fus=5.77,Height_fus=6.13,!See liftcruise_v0.vsp3
+     SET_Swet=1,
+     Swet=368.851, ! See liftcruise_v0_compgeom.csv
+     Sproj=42.07, 
+   ! aerodynamics
+     DoQ_cont=0.,DoQV_cont=0.,
+     AoA_zl=0.,AoA_max=20.,SS_max=35.,
+     SET_lift=2,dLoQda=0.,dCLda=0.,
+     SET_moment=2,CM0=-0.005,dCMda=0.025,
+     SET_side=2,
+     SET_yaw=2,
+     SET_drag=2,SET_Dfit=2,SET_Drb=2,SET_Vdrag=2,SET_Sdrag=2,
+     CD=0.0045,CDV=.0070, ! low drag fuselage
+     MODEL_drag=0,AoA_Dmin=0.,Kdrag=15.,AoA_tran=25.,
+   ! weight
+     fWbody_crash=0.06,

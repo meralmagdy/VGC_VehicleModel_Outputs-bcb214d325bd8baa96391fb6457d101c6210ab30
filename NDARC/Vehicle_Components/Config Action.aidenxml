@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<configAction uuid="e228ab55-1b66-430c-b6c8-f61a46abc465">
+  <name>Config Action</name>
+  <source><![CDATA[     config='rotorcraft',]]></source>
+</configAction>

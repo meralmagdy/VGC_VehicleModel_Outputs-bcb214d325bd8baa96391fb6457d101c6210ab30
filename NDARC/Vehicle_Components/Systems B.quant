@@ -1,0 +1,27 @@
+     title='UAM Systems',
+   ! weight
+     SET_Wpayload=2,Upass=200.,
+     Wcrew=0.0001,
+     Wtrap=10.,
+     SET_Wvib=1,Wvib=0.,fWvib=0.05, ! 2-bladed rotors
+     SET_Wcont=1,Wcont=0.,fWcont=0.05,
+   ! systems and equipment
+     WEQhyd=0.,Wauxpower=0.,Wpneumatic=0.,
+     Winstrument=10.,WMEQ=40.,Welectrical=70.0, ! Welectrical=10+10/person
+     Wenviron=90., ! ~15/person
+     SET_Wfurnish=1,Wfurnish=178., ! ~30/person
+   ! flight control
+     Wfc_cc=0.,Wfc_afcs=40.,
+     MODEL_RWfc=1, ! Lift rotors are fixed pitch; pusher collective
+     dWRWfc_nb = 10., !Take out the fixed pitch lifter controls
+     dWRWfc_mb = 0., !Take out the fixed pitch lifter controls
+     dWRWfc_b = 0., !Take out the fixed pitch lifter controls
+     fRWfc_nb=0.,
+     fRWhyd=0.,KIND_WRWfc=1,xRWfc_red=1.,
+     MODEL_FWfc=1,fFWfc_nb=.4,fFWhyd=0.,
+     MODEL_CVfc=0,
+   ! anti-icing
+   ! No anti-ice
+   MODEL_DI = 0, dWDIelect = 0.001, dWDIsys = 0.001, !Essentially zero, but want the line in the weight statement.
+     !MODEL_DI=1,kDeIce_elec=8*0.15,kDeIce_rotor=8*0.15,kDeIce_air=0.006,
+     SET_fold=0,

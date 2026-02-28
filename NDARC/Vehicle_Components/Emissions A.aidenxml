@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="02d75878-ef93-429f-987f-c68cfca138f6">
+  <name>Emissions A</name>
+  <quant>Emissions</quant>
+  <lastModified>3/15/18, 9:44 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

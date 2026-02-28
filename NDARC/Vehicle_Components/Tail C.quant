@@ -1,0 +1,21 @@
+     title='Horizontal Tail',
+     TailVolRef = 1,
+     SET_tail='vol+aspect',
+     KIND_tail = 1,
+     KIND_TailVol=1,
+     area = 24.77,
+     AspectRatio=4.3,
+     TailVol=0.77,
+     taper=1.,sweep=0.,dihedral=0.,thick=0.20,fchord_cont=0.35, fspan_cont = 1.,
+     cant=0.,incid=0.,
+   ! aerodynamics
+     CLmax=1.2,SET_lift=2,dCLda=5.7,
+     SET_drag=2,SET_Vdrag=2,
+     CD=0.020,CDV=0.020,
+     AoA_Dmin=0.,MODEL_drag=0,
+   ! weight
+     Vdive=250.,
+     !               1        2         3         4        5        6        7           8          9          10        11        12      13
+     !             'coll', 'latcyc', 'lngcyc', 'pedal', 'flap', 'elevator', 'aileron', 'rudder', 'pusher', 'hoverp', 'gen amp',
+     T_cont(1,1)=    0.,      0.,      1.,       0.,      0.,      0.,         0.,        1.,       0.,      0.,        0.,        ! helicopter
+     T_cont(1,2)=    0.,      0.,      1.,       0.,      0.,      0.,         0.,        1.,       0.,      0.,        0.,        ! airplane

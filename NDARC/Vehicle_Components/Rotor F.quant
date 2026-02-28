@@ -1,0 +1,11 @@
+! ##############################################################################
+! IRR-Rotor-06 [Linked from Copy of OLF-Rotor-01]
+! Created: 06:11:27 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Inner Right Rear Rotor (#6)',
+    rotate=-1,
+    kPropulsion = 6,
+    cant_hub = -8.,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(6)=1.,xp_multi(6)=1.,xf_multi(6)=1.,xf_multi(5)=.65, ! twin rotor perf

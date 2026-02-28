@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="fa5ebc43-6c1d-4076-a00f-4c547d71c637">
+  <name>FuelTank B</name>
+  <quant>FuelTank</quant>
+  <lastModified>5/11/18, 10:57 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseTE6.list</sourceFile>
+  <annotations/>
+</fragment>

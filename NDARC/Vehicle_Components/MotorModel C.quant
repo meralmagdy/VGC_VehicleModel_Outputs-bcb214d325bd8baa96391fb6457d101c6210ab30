@@ -1,0 +1,15 @@
+title = 'Electric Generator Model',
+      ident = 'generator',
+ ! Engine Ratings
+      nrate = 4,
+      rating = 'MCP  ', 'IRP  ', 'MRP  ', 'CRP  ',
+ ! Weight
+      MODEL_weight=2,KIND_design=0,
+    ! MODEL_weight=1,Kwt0_motor=0.000,Kwt1_motor=0.000,Kwt2_motor=1.510,Xwt_motor=0.9000,
+    ! MODEL_weight=1,Kwt0_motor=0.000,Kwt1_motor=0.2,Kwt2_motor=0.000,Xwt_motor=0.9000, ! include controller
+      P0_ref     =     1500.,     2250.,     2250.,     2250.,
+      Ppeak_ref  =     2500.,     2500.,     2500.,     2500.,
+      Nspec_ref  =  6000.,
+      Nmax_ref   =  8000.,
+ ! Performance
+      KIND_eff=1,eta_motor=0.97,loss_motor=0., ! fixed

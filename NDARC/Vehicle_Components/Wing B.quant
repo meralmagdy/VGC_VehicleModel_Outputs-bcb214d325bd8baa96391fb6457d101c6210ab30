@@ -1,0 +1,34 @@
+     title = 'main wing',
+     nRotorOnWing = 8,
+     RotorOnWing = 1, 2, 3, 4, 5, 6, 7, 8,
+     wingload = 34.5, !27 would be nice
+     area = 186.0,
+     fDGW = 1., !
+     span=47.5, RotorForSpan=1, fSpan=4.25, chord=3.18, AspectRatio = 12.12,
+     thick=.22, fWidth_box=0.5,
+     dCLda=5.73, CMac=-0.03,AoA_zl = -2.,
+     incid = 3.,
+     Eind = 0.85, !Taper and tip shaping good
+     SET_drag=2, SET_Vdrag=2, SET_wb=1,
+     CLmax = 1.8,
+     CD=0.015, CDV=2.,
+     DoQ_wb=1.0,
+   ! area wing weight model
+   ! MODEL_weight=1,MODEL_wing=1,
+     Uprim=7.5, fWfair=0., fWfit=0., fWflap=.0,
+   ! parametric wing weight model
+     MODEL_weight = 1, MODEL_wing = 2,
+     fLift = 1.0,
+     bFold = 0.0,
+     Vdive = 200.,
+   ! tiltrotor wing weight
+   !  MODEL_weight=1, MODEL_wing=3,
+     CTs_jump=.20, n_jump=2.0, Vtip_jump=650.,
+     thickTR=.22, SET_Attach=1, fAttach=0.8, fRG_pylon=.24, freq_beam=0.2, freq_chord=0.2, freq_tors=0.8, Vtip_freq=650.,
+     MODEL_form=1, eff_spar=.7154, eff_box=.6664, C_t=.75, C_j=.5, C_m=1.5,
+     E_spar=10.E6, E_box=10.E6, G_box=3.8E6,
+     StrainU_spar=.0068, StrainU_box=.0068,
+     density_spar=.10, density_box=.10,
+     Uflap=0., Ufair=0., fWfitTR=.0, fWfoldTR=0., TECH_prim=0.5623, TECH_fair=1.503, TECH_fit=0.5917, TECH_flap=0.4687,
+   ! support not wing; takeoff (if freq_beam<.35, freq_chord<.9) and torsion
+     UextTR=0., Uext=0.,

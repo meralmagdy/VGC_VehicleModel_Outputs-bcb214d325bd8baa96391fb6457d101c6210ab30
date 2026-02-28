@@ -1,0 +1,10 @@
+     title='Li-Ion Battery Model',
+     ident='battery',
+     Vref=4.2,xmbd=14.,xCCmax=3.5,DoDmin=.05,DoDmax=.85,
+   ! Li-Ion
+     MODEL_battery=2,
+     fcrit=.6,fd=1.,nFV=0,
+     Tref=23.,fTC=.05,R=.19,kdI=.11,kVT=.000004,kdT=.007,
+     fc=1.,kcV=.15,ks=.1,
+   ! simple (useful for model development)
+   ! MODEL_battery=1,KIND_eff=1,eta_dischrg=.98,eta_chrg=.98, ! fixed efficiency

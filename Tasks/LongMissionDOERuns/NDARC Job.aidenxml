@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<job uuid="5aa2dadc-1211-4075-8885-9a6ebe635d65">
+  <name>NDARC Job</name>
+  <created>1/23/26, 11:55 PM</created>
+  <useDefaultJobSettings>true</useDefaultJobSettings>
+  <initInput>0</initInput>
+  <initData>0</initData>
+  <actError>1</actError>
+  <actVersion>0</actVersion>
+  <openStatus>1</openStatus>
+  <showIterationVisualizer>true</showIterationVisualizer>
+  <title>NDARC Job</title>
+  <subtitle1/>
+  <subtitle2/>
+  <subtitle3/>
+  <fileOutput>Output.out</fileOutput>
+  <fileDesign>Design.design</fileDesign>
+  <filePerf>Performance.perf</filePerf>
+  <fileGeometry>Geometry.geom</fileGeometry>
+  <fileAircraft>Aircraft.acd</fileAircraft>
+  <fileSolution>Solution.soln</fileSolution>
+  <fileSketch>Sketch.dxf</fileSketch>
+  <fileEngine>Engine.eng</fileEngine>
+  <fileAero>Aero.aero</fileAero>
+  <fileError>Error.err</fileError>
+  <taskSize>false</taskSize>
+  <taskMission>true</taskMission>
+  <taskPerf>true</taskPerf>
+  <taskMapEngine>false</taskMapEngine>
+  <taskMapAero>false</taskMapAero>
+  <writeInput>2</writeInput>
+  <writeFlight>0</writeFlight>
+  <writeInputFlags/>
+  <units>1</units>
+  <fileDesignSelection>false</fileDesignSelection>
+  <filePerfSelection>true</filePerfSelection>
+  <fileGeometrySelection>false</fileGeometrySelection>
+  <fileAircraftSelection>false</fileAircraftSelection>
+  <fileSolutionSelection>false</fileSolutionSelection>
+  <fileSketchSelection>false</fileSketchSelection>
+  <fileEngineSelection>false</fileEngineSelection>
+  <fileAeroSelection>false</fileAeroSelection>
+  <fileErrorSelection>false</fileErrorSelection>
+  <link>f149f096-3c35-441a-a935-5415434a2143</link>
+  <link>9b1f1e45-a494-4553-8910-1b674d92f40d</link>
+  <link>60769b04-204e-4e15-865b-f9b062b2472c</link>
+  <link>69719a71-fcfc-45e6-9f30-67f3cd009e54</link>
+  <link>a1b8961c-d5ce-4203-aee6-e2c1ea7188b8</link>
+</job>

@@ -1,0 +1,8 @@
+     title='Cost for UAM vehicle',
+     FuelPrice=2.79,EnergyPrice=0.0305, ! November 2017
+     Npass=2,
+     IntRate=4.,  !2018 has pretty low interest rates. Investment-grade on 2 Apr 2018: 4.05%, high-yeild: 5.97%, source https://markets.on.nytimes.com/research/markets/bonds/bonds.asp
+     rComp=1500.,
+     fWcomp_body=0.6,
+     fWcomp_tail=0.8,
+     fWcomp_wing=0.8,

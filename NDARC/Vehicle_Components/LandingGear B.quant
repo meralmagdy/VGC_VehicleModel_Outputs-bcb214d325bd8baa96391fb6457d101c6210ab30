@@ -1,0 +1,6 @@
+     title='Low Drag Fixed Landing Gear',
+     KIND_LG=0, ! fixed
+   ! drag
+     DoQ=0.35,
+   ! weight
+     nLG=3,fWLG_crash=0.15,fWLG_ret=0.,fWLG_basic=0.0035,  

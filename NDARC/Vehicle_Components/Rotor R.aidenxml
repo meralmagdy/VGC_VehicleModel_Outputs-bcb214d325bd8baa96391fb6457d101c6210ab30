@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="55b061e1-9c97-4490-aaee-d421f8356ef3">
+  <name>Rotor R</name>
+  <quant>Rotor</quant>
+  <lastModified>5/7/18, 7:03 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseTE6.list</sourceFile>
+  <annotations/>
+</fragment>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project uuid="3a371aac-3ccb-4545-aa7c-5a9361923602" version="2.1.7.202404261613">
+  <name>Concept-LiftCruise6.1</name>
+  <repository>git:file://C:\Users\malabady3\Downloads\AIDEN-win64-2.1.7-hot-fix\AIDEN-win64-2.1.7-hot-fix\Concept-LiftCruise6.1</repository>
+  <childrenOrder>
+    <childId>d5447b82-546b-4c37-a645-ad8487e4f7d7</childId>
+    <childId>f9550d37-5478-4470-a884-9fdfcb420da7</childId>
+  </childrenOrder>
+</project>

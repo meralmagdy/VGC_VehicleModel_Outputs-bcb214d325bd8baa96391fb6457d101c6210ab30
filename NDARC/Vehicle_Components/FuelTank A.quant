@@ -1,0 +1,11 @@
+     title='Fuel Tank - Battery',
+     SET_burn=2,IDENT_battery='battery'
+   ! energy for hover engine out: 6700 MJ/hr => 225 MJ for 2 min => 345 lb
+     Efuel_cap=1063., ! MJ
+   ! aux tanks
+     Eaux_cap=100.,DoQ_auxtank=0.,eWauxtank=1.87,
+     eWtank=1.87, ! MJ/kg (650 Wh/kg uninstalled, 80% useable energy = 520 Wh/kg)
+     energy_density=2.25, ! MJ/L
+     fBMS=0.3, ! installation (installed 400 Wh/kg)
+     MODEL_plumb=1,fWplumb=0.,fWire=0.,
+     TECH_tank=1.,TECH_plumb=1.,

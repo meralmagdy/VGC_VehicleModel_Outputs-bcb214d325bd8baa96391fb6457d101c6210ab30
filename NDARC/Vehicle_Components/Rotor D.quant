@@ -1,0 +1,11 @@
+! ##############################################################################
+! ILR-Rotor-04 [Linked from Copy of OLF-Rotor-01]
+! Created: 06:11:52 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Inner Left Rear Rotor (#4)',
+    rotate=1,
+    kPropulsion = 4,
+    cant_hub = 8.,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(4)=1.,xp_multi(4)=1.,xf_multi(4)=1.,xf_multi(3)=.65, ! twin rotor perf

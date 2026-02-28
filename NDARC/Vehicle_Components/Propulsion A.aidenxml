@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="f2904cb7-6545-4413-a697-049230f3b945">
+  <name>Propulsion A</name>
+  <quant>Propulsion</quant>
+  <lastModified>5/8/18, 5:53 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="f2d7cdb7-ef3e-4062-8dc5-cc7d87cf8c2a">
+  <name>Rotor B</name>
+  <quant>Rotor</quant>
+  <lastModified>5/8/18, 5:53 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <inheritsFrom>e4b2f141-92c2-4f11-8e65-a90b686eaf7d</inheritsFrom>
+  <isReferenceCopy>false</isReferenceCopy>
+  <annotations/>
+</fragment>

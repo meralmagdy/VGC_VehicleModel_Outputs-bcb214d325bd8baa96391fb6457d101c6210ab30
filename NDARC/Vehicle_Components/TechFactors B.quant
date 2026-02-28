@@ -1,0 +1,27 @@
+   ! cost
+     TECH_cost_af=1.,TECH_cost_maint=1.,
+   ! flight control
+     TECH_RWfc_b=0.00, TECH_RWfc_mb=0.000, TECH_RWfc_nb=0.0, TECH_RWhyd=0.000, ! only collective for pusher
+     !TECH_RWfc_b=8*0., 0.300, TECH_RWfc_mb=8*0.,0.500, TECH_RWfc_nb=8*0., 0.9, TECH_RWhyd=8*0., 0.500, ! only collective for pusher
+     TECH_FWfc_nb=0.5,TECH_FWfc_mb=0.5, ! fixed wing, a guess
+     TECH_CVfc_mb=1.,TECH_CVfc_nb=1., ! conversion
+   ! anti-icing
+     TECH_DIelect=1.,TECH_DIsys=1.,
+   ! fuselage
+     TECH_body=0.759,TECH_mar=1.,TECH_press=1.,TECH_crash=0.9,TECH_ftfold=1.,TECH_fwfold=1.,
+     TECH_LG=1.,TECH_LGret=1.,TECH_LGcrash=1.,
+   ! rotor profile power
+     TECH_drag=9*1.,
+   ! rotor
+     TECH_blade=9*0.916,TECH_hub=9*0.759,TECH_spin=9*1.,TECH_rfold=9*1.,TECH_tr=9*1., 
+     TECH_rsupt = 8*0.65, !Lightweight booms do not take long-term loads at speed.
+   ! fuel tank
+     TECH_tank=1.,TECH_plumb=1.,
+   ! drive system
+     TECH_gb=9*0.738,TECH_rs=9*0.738,TECH_ds=9*0.69,
+     TECH_rb=9*0.1, !electronic brakes, then just a little friction brake or pin
+   ! engine group
+     TECH_eng=9*1.63,
+     TECH_cowl=9*.5,TECH_pylon=9*0.85,TECH_supt=9*1.,TECH_air=9*1.,TECH_exh=9*1.,TECH_acc=9*0.,1.0,0.,
+   ! wing
+     TECH_prim=0.75,TECH_fair=0.65,TECH_fit=0.65,TECH_flap=0.65,

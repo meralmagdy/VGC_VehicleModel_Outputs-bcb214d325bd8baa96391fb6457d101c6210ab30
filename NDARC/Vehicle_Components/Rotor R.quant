@@ -1,0 +1,46 @@
+     title='Pusher Prop (#9)', ! Rotor #9
+     config='prop+stop', direction = '+x',
+     diskload=6.,CWs=0.12,  ! design conditions
+     radius=4.5, ! See TriSideBySideCompound_v0p0.vsp3
+     kPropulsion=9,fArea=1.,fDGW=0.333, ! From VSP sketch; 2 x 8 ft dia + 4 x 4 ft dia = 150.796 ft^2
+     Vtip_ref=600.,600., ! A lot of thrust required, so need to bump up tip speed and solidity.
+        INPUT_Vtip=2,fRPM_cruise=1.,fRPM_man=1.,fRPM_oei=1.,fRPM_xmsn=1.,
+     SET_limit_rs=2,Plimit_rs=425.,fPlimit_rs=1.,
+     sigma=0.22,rotate=-1,nblade=6,
+     SET_chord=2,taper=.75,SET_twist=1,twistL=-12.,
+     KIND_hub=2,flapfreq=1.25,gamma=4., ! hingeless
+     dclda=5.7,tiploss=.97,xroot=0.10,thick=.12,
+     SET_geom='std',
+     incid_hub=0.,cant_hub=0., !
+   ! control
+     KIND_control=4,INPUT_lngcyc=0, ! pitch and NFP
+     !               1        2         3         4        5        6        7           8          9          10        11        12      13
+     !             'coll', 'latcyc', 'lngcyc', 'pedal', 'flap', 'elevator', 'aileron', 'rudder', 'pusher', 'hoverp', 'gen amp',
+     T_coll(1,1)=      0.,       0.,       0.,      0.,     0.,         0.,        0.,       0.,       1.,       0.,        0.,     ! helicopter
+     T_coll(1,2)=      0.,       0.,       0.,      0.,     0.,         0.,        0.,       0.,       1.,       0.,        0.,     ! airplane
+   ! hingeless rotor model
+     MODEL_Ftpp=2,MODEL_Fpro=2,
+   ! induced power
+     Ki_hover=1.08,Ki_climb=1.08,Ki_prop=1.85,Ki_edge=1.85,Ki_min=1.05,
+     CTs_Hind=.06,kh1=1.5,kh2=-5.,CTs_Pind=.06,kp1=1.5,kp2=-5.,CTs_Tind=.12,kt1=-2.,kt2=0.,
+     mu_edge=0.3,ke1=0.,ke2=0.,ke3=1.,Xe=3.,mu_prop=1.,ka1=0.,ka2=0.,ka3=0.,
+   ! profile power
+     MODEL_basic=2,
+     CTs_Dmin=.08,d0_hel=.0088,d0_prop=.0088,d1_hel=.0,d1_prop=.0,d2_hel=.045,d2_prop=.045,
+     dprop=0.,Xprop=2.,CTs_sep=.10,dsep=0.,Xsep=4.,df1=-.0011,df2=.015,Xf=3.,
+     MODEL_stall=1,nstall=12,
+        mu_stall=0.,.05,.10,.15,.20,.25,.30,.35,.40,.50,.60,.80,
+        CTs_stall=.17,.165,.16,.155,.155,.155,.15,.15,.15,.15,.15,.15,
+     fstall=1.,dstall1=2.,dstall2=10.,Xstall1=2.,Xstall2=3.,
+     MODEL_comp=1,Mdd0=.79,Mddcl=0.,dm1=.01,dm2=1.,Xm=2.7,
+   ! interference
+     MODEL_twin='none',xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0., xh_multi(9)=1.0, xp_multi(9)=1.0, xf_multi(9)=1.0, ! preliminary
+   ! drag
+     SET_Spylon=1,Swet_pylon=8.163, ! 1/2 of boom, see Cora-compgeom.csv
+     SET_Dhub=2,SET_Vhub=2,SET_Dpylon=2,SET_Vpylon=2,
+     CD_hub=0.0015,CDV_hub=0.0015,
+     CD_pylon=0.0045,CDV_pylon=0.0045, ! low drag pylon
+   ! interference
+     MODEL_int=0,
+   ! weight
+     dWrsupt=20., ! 1/2 of boom weight

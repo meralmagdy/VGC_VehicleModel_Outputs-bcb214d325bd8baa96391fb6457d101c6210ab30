@@ -1,0 +1,21 @@
+     title='OLF Motor (#1)',
+     nEngine=1,nEngine_main=1,
+     kPropulsion=1,fPsize=1.,
+     MODEL_engine='motor',IDENT_engine='motor',
+     Peng=98.,rating_to='IRP',
+     SET_geom=0,SET_Swet=2,kSwet=0.8,
+   ! torque limit
+     SET_limit_es=2,Plimit_es=180.,fPlimit_es=2.0,
+   ! installation
+     Kffd=1.0,fPloss_inlet=0.,fPloss_ps=0.,
+     fPloss_exh=0.,fMF_auxair=0.,eta_auxair=1.,
+     fPloss_exh_IRon=0.,fMF_auxair_IRon=0.,eta_auxair_IRon=1.,
+   ! drag
+     MODEL_drag=0,Idrag=90.,
+     SET_drag=2,SET_Vdrag=2,
+     CD=0.1,CDV=0., !include electronics cooling drag here
+   ! weight
+     MODEL_air=0,MODEL_nac=0,
+     fWpylon=0.,fWair=0.45,
+     Kwt0_exh=0.,Kwt1_exh=0.,
+     MODEL_lub=1,

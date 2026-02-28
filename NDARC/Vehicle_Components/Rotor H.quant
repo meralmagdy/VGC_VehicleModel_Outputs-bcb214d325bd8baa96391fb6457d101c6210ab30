@@ -1,0 +1,10 @@
+! ##############################################################################
+! ORR-Rotor-08 [Linked from Copy of OLF-Rotor-01]
+! Created: 06:10:46 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Outer Right Rear Rotor (#8)',
+    rotate=1,
+    kPropulsion = 8,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(8)=1.,xp_multi(8)=1.,xf_multi(8)=1.,xf_multi(7)=.65, ! twin rotor perf

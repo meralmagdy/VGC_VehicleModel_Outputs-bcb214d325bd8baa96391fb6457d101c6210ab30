@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="5777ea4d-383c-483b-9907-886a7add64b0">
+  <name>BatteryModel A</name>
+  <quant>BatteryModel</quant>
+  <lastModified>4/24/18, 12:40 PM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

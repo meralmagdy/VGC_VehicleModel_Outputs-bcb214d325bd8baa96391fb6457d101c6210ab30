@@ -1,0 +1,55 @@
+     title='Outer Left Forward Rotor (#1)', ! Rotor #1
+     config = 'main+stop',
+     diskload=10.26,
+     CWs=0.068,  ! design conditions .068
+     CWs=0.10, ! design conditions, lift-offset rotor (6k/ISA)
+     radius=5., ! See Aiming for DL=8 at 5000 lb DGW
+     kPropulsion=1,fArea=1.,fDGW=0.125, ! 8 lifting rotors
+     Vtip_ref=550.,5.,
+        INPUT_Vtip=2,fRPM_cruise=1.,fRPM_man=1.,fRPM_oei=1.,fRPM_xmsn=1.,
+     SET_limit_rs=2,Plimit_rs=150.,fPlimit_rs=1.,
+     sigma=0.21, !0.13 was good enough for hover and cruise, but in conversion it wasn't enough.
+     rotate=1,nblade=2,
+     SET_chord=2,taper=.75,SET_twist=1,twistL=-15.,
+     KIND_hub=2,flapfreq=1.25,gamma=4., ! hingeless
+     dclda=5.7,tiploss=.97,xroot=0.10,thick=.12,
+     SET_geom='std',
+     incid_hub=0.,cant_hub=0., !
+   ! control
+     INPUT_coll = 1,
+     KIND_control=4,INPUT_lngcyc=0, ! pitch and NFP
+     !               1        2         3         4        5        6        7           8          9          10        11        12      13
+     !             'coll', 'latcyc', 'lngcyc', 'pedal', 'flap', 'elevator', 'aileron', 'rudder', 'pusher', 'hoverp', 'gen amp',
+     T_coll(1,1)=      0.,       0.,       0.,      0.,     0.,         0.,        0.,       0.,       0.,       1.,        0.,    ! helicopter
+     T_coll(1,2)=      0.,       0.,       0.,      0.,     0.,         0.,        0.,       0.,       0.,       1.,        0.,    ! airplane
+   ! hingeless rotor model
+     MODEL_Ftpp=2,MODEL_Fpro=2,
+   ! calibration July 2018 (nBlade=2, sigma=.1731, taper=.75, twist=-15
+   ! induced power
+     Ki_hover=1.20,Ki_climb=1.20,Ki_prop=1.85,Ki_edge=2.25,Ki_min=1.05,
+     CTs_Hind=.06,kh1=2.5,kh2=-2.,CTs_Pind=.06,kp1=2.5,kp2=-2.,CTs_Tind=.12,kt1=0.,kt2=0.,
+     mu_edge=0.3,ke1=0.,ke2=0.,ke3=1.,Xe=3.,mu_prop=1.,ka1=0.,ka2=0.,ka3=0.,
+   ! profile power
+     MODEL_basic=2,
+     CTs_Dmin=.08,d0_hel=.0080,d0_prop=.0080,d1_hel=.005,d1_prop=.005,d2_hel=.02,d2_prop=.02,
+     dprop=0.,Xprop=2.,CTs_sep=.10,dsep=0.,Xsep=4.,df1=.001,df2=.005,Xf=3.,
+     MODEL_stall=1,nstall=12,
+        mu_stall=0.,.05,.10,.15,.20,.25,.30,.35,.40,.50,.60,.80,
+        CTs_stall=.17,.155,.14,.13,.13,.135,.135,.13,.125,.12,.12,.12,
+     fstall=1.,dstall1=.05,dstall2=0.,Xstall1=1.,Xstall2=3.,
+     MODEL_comp=1,Mdd0=.79,Mddcl=0.,dm1=.01,dm2=1.,Xm=2.7,
+   ! interference
+     MODEL_twin='multirotor',xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0., xh_multi(1)=1.0, xp_multi(1)=1.0, xf_multi(1)=1.0, !preliminary
+   ! drag
+     SET_Spylon=1,Swet_pylon=8.163, ! 1/2 of boom
+     SET_Dhub=2,SET_Vhub=2,SET_Dpylon=2,SET_Vpylon=2,
+     CD_hub=0.0025,CDV_hub=0.0025, ! faired hub, but it's a big hub with cooling gap and squirrel cage blades built in
+     CD_pylon=0.010,CDV_pylon=0.010, ! low drag pylon
+     CD_hubstop=0.0025,
+     CD_bladestop=.025,
+     CD_hub=0.0050,CDV_hub=0.0050,CD_pylon=0.0200,CDV_pylon=0.0200,CD_hubstop=0.0050, ! more realistic drag
+   ! interference
+     MODEL_int=0,
+   ! weight
+     dWrsupt=35., ! 1/2 of boom weight
+    ! no controls

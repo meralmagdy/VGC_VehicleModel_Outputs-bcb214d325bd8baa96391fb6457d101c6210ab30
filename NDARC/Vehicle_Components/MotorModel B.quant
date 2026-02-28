@@ -1,0 +1,14 @@
+      title = 'Electric Motor Model',
+      ident = 'motor',
+ ! Engine Ratings
+      nrate = 4,
+      rating = 'MCP  ', 'IRP  ', 'MRP  ', 'CRP  ',
+ ! Weight
+      MODEL_weight=2,KIND_design=1, ! balance of plant in TECH_eng
+ ! Reference
+      P0_ref     =     200.,     300.,     300.,     300.,
+      Ppeak_ref  =     400.,     400.,     400.,     400.,
+      Nspec_ref  =  8000.,
+      Nmax_ref   =  10000.,
+ ! Performance
+      KIND_eff=1,eta_motor=0.95,loss_motor=0.,

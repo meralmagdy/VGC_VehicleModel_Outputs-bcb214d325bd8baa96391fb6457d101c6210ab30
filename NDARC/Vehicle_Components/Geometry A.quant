@@ -1,0 +1,37 @@
+   ! fixed geometry (INPUT_geom=1); SL +aft, BL +right, WL +up
+     loc_cg%SL          = 12.00,loc_cg%BL          =  0.000,loc_cg%WL          = 4.25, !SL was 11.5
+     loc_fuselage%SL    =  9.00,loc_fuselage%BL    =  0.000,loc_fuselage%WL    = 4.25,
+     loc_gear%SL        =  9.00,loc_gear%BL        =  0.000,loc_gear%WL        = 2.00,
+     loc_rotor(1)%SL    =  5.07,loc_rotor(1)%BL    = -18.75,loc_rotor(1)%WL    = 6.73, ! OLF
+     loc_pylon(1)%SL    =  5.07,loc_pylon(1)%BL    = -18.75,loc_pylon(1)%WL    = 7.60,
+     loc_rotor(2)%SL    = 19.20,loc_rotor(2)%BL    = -18.75,loc_rotor(2)%WL    = 9.01, ! OLR
+     loc_pylon(2)%SL    = 19.20,loc_pylon(2)%BL    = -18.75,loc_pylon(2)%WL    = 8.00, ! higher on aft
+     loc_rotor(3)%SL    =  4.63,loc_rotor(3)%BL    =  -8.45,loc_rotor(3)%WL    = 7.04, ! ILF
+     loc_pylon(3)%SL    =  4.63,loc_pylon(3)%BL    =  -8.13,loc_pylon(3)%WL    = 6.04,
+     loc_rotor(4)%SL    = 18.76,loc_rotor(4)%BL    =  -8.45,loc_rotor(4)%WL    = 9.30, ! ILR
+     loc_pylon(4)%SL    = 18.76,loc_pylon(4)%BL    =  -8.35,loc_pylon(4)%WL    = 8.30,
+     loc_rotor(5)%SL    =  4.63,loc_rotor(5)%BL    =   8.45,loc_rotor(5)%WL    = 7.04, ! IRF
+     loc_pylon(5)%SL    =  4.63,loc_pylon(5)%BL    =   8.13,loc_pylon(5)%WL    = 6.04,
+     loc_rotor(6)%SL    = 18.76,loc_rotor(6)%BL    =   8.45,loc_rotor(6)%WL    = 9.30, ! IRR
+     loc_pylon(6)%SL    = 18.76,loc_pylon(6)%BL    =   8.35,loc_pylon(6)%WL    = 8.30,
+     loc_rotor(7)%SL    =  5.07,loc_rotor(7)%BL    =  18.75,loc_rotor(7)%WL    = 6.73, ! ORF
+     loc_pylon(7)%SL    =  5.07,loc_pylon(7)%BL    =  18.75,loc_pylon(7)%WL    = 7.60,
+     loc_rotor(8)%SL    = 19.20,loc_rotor(8)%BL    =  18.75,loc_rotor(8)%WL    = 9.01, ! ORR
+     loc_pylon(8)%SL    = 19.20,loc_pylon(8)%BL    =  18.75,loc_pylon(8)%WL    = 8.00,
+     loc_rotor(9)%SL    = 31.94,loc_rotor(9)%BL    =  0.000,loc_rotor(9)%WL    = 7.79, ! Pusher
+     loc_pylon(9)%SL    = 31.94,loc_pylon(9)%BL    =  0.000,loc_pylon(9)%WL    = 7.79,
+     loc_wing(1)%SL     = 10.69,loc_wing(1)%BL     =  0.000,loc_wing(1)%WL     = 8.50, ! Main wing
+     loc_tail(1)%SL     = 29.10,loc_tail(1)%BL     =  0.000,loc_tail(1)%WL     = 8.01, ! Horizontal Tail
+     loc_tail(2)%SL     = 28.35,loc_tail(2)%BL     =  0.000,loc_tail(2)%WL     =10.30, ! Vertical Tail
+     loc_auxtank(1,1)%SL= 12.00,loc_auxtank(1,1)%BL=  0.000,loc_auxtank(1,1)%WL= 6.00,
+     loc_engine(1)%SL   =  5.07,loc_engine(1)%BL   = -18.75,loc_engine(1)%WL   = 6.73, ! OLF
+     loc_engine(2)%SL   = 19.20,loc_engine(2)%BL   = -18.75,loc_engine(2)%WL   = 9.01, ! OLR
+     loc_engine(3)%SL   =  4.63,loc_engine(3)%BL   =  -8.45,loc_engine(3)%WL   = 7.04, ! ILF
+     loc_engine(4)%SL   = 18.76,loc_engine(4)%BL   =  -8.45,loc_engine(4)%WL   = 9.30, ! ILR
+     loc_engine(5)%SL   =  4.63,loc_engine(5)%BL   =   8.45,loc_engine(5)%WL   = 7.04, ! IRF
+     loc_engine(6)%SL   = 18.76,loc_engine(6)%BL   =   8.45,loc_engine(6)%WL   = 9.30, ! IRR
+     loc_engine(7)%SL   =  5.07,loc_engine(7)%BL   =  18.75,loc_engine(7)%WL   = 6.73, ! ORF
+     loc_engine(8)%SL   = 19.20,loc_engine(8)%BL   =  18.75,loc_engine(8)%WL   = 9.01, ! ORR
+     loc_engine(9)%SL   = 30.94,loc_engine(9)%BL   =  0.000,loc_engine(9)%WL   = 7.79, ! Pusher
+     loc_engine(10)%SL  = 30.94,loc_engine(10)%BL  =  0.000,loc_engine(10)%WL  = 7.79, ! Pusher
+     loc_engine(11)%SL  = 30.94,loc_engine(11)%BL  =  0.000,loc_engine(11)%WL  = 7.79, ! Pusher

@@ -1,0 +1,11 @@
+! ##############################################################################
+! ILF-Rotor-03 [Linked from Copy of OLF-Rotor-01]
+! Created: 06:12:02 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Inner Left Forward Rotor (#3)',
+    rotate=-1,
+    kPropulsion = 3,
+    cant_hub = 8.,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(3)=1.,xp_multi(3)=1.,xf_multi(3)=1., ! twin rotor perf

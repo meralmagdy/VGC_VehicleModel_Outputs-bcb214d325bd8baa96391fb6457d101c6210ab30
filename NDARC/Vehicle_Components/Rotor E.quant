@@ -1,0 +1,11 @@
+! ##############################################################################
+! IRF-Rotor-05 [Linked from Copy of OLF-Rotor-01]
+! Created: 06:11:40 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Inner Right Forward Rotor (#5)',
+    rotate=1,
+    kPropulsion = 5,
+    cant_hub = -8.,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(5)=1.,xp_multi(5)=1.,xf_multi(5)=1., ! twin rotor perf

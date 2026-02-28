@@ -1,0 +1,2 @@
+ trace_size=2,!trace_case=2,
+ relax_trim=.2,deriv_trim=2,toler_trim=.0002,niter_trim=200,

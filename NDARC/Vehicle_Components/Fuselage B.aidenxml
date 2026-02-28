@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="5ca13a42-e078-458b-a401-aeb1f3541c0c">
+  <name>Fuselage B</name>
+  <quant>Fuselage</quant>
+  <lastModified>4/26/18, 7:56 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseTE6.list</sourceFile>
+  <annotations/>
+</fragment>

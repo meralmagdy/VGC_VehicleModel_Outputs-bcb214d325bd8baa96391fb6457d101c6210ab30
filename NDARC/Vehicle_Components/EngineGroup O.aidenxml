@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="c5071660-6e63-4495-87c9-07178163559e">
+  <name>EngineGroup O</name>
+  <quant>EngineGroup</quant>
+  <lastModified>4/30/18, 2:21 PM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseTE6.list</sourceFile>
+  <inheritsFrom>328ab8d2-8cde-47d7-bdc1-b280dd3e8942</inheritsFrom>
+  <isReferenceCopy>false</isReferenceCopy>
+  <annotations/>
+</fragment>

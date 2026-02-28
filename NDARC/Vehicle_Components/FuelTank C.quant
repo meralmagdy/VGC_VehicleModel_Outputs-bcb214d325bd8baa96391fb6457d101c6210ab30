@@ -1,0 +1,7 @@
+     title='Fuel Tank',
+     Wfuel_cap=160.,fuel_density=6.5,
+   ! aux tanks
+     Waux_cap=100.,DoQ_auxtank=0.,fWauxtank=0.11,
+   ! weight
+     ntank_int=2,nplumb=2,Ktoler=2.0,
+     K0_plumb=10.,K1_plumb=.05,

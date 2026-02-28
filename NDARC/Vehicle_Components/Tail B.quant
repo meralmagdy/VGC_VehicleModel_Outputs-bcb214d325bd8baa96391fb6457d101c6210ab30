@@ -1,0 +1,17 @@
+     title='Vertical Tail',
+     TailVolRef = 1,
+     KIND_tail = 2,
+     SET_tail='vol+aspect',
+     KIND_TailVol=1,
+     area = 20.91,
+     AspectRatio = 1.18,
+     TailVol=0.042,
+     taper=1.,sweep=10.,dihedral=0.,thick=0.20,fchord_cont=0.4,
+     cant=0.,incid=0.,
+   ! aerodynamics
+     CLmax=1.0,SET_lift=2,dCLda=5.7,
+     SET_drag=2,SET_Vdrag=2,
+     CD=0.020,CDV=0.020,
+     AoA_Dmin=0.,MODEL_drag=0,
+   ! weight
+     Vdive=250.,

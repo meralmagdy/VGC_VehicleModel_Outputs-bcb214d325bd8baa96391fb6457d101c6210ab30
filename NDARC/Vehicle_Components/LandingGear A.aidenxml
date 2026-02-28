@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="c328d3c5-b53c-48fe-a12b-4c0b739c9d06">
+  <name>LandingGear A</name>
+  <quant>LandingGear</quant>
+  <lastModified>7/6/18, 10:56 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

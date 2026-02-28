@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="e5e2145c-52da-4a4c-94aa-85210be7d0b7">
+  <name>Aircraft B</name>
+  <quant>Aircraft</quant>
+  <lastModified>5/16/18, 7:24 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseTE6.list</sourceFile>
+  <annotations/>
+</fragment>

@@ -1,0 +1,12 @@
+     title='turboelectric Engine/Generator (#10)',
+   ! losses
+     MODEL_Xloss=1,
+     fPloss_xmsn=0.02,Ploss_windage=0.0,
+     Pacc_0=0.,Pacc_d=0.,Pacc_n=0.,fPacc_ECU=0.,fPacc_IRfan=0.,
+   ! geometry
+     SET_length=2,fLength_ds=1.0,
+   ! torque limit
+     Plimit_ds=1000.,fPlimit_ds=1.0,
+   ! weight
+     kEngineGroup_wt=8,9,
+     ngearbox=1,ndriveshaft=1,fShaft=0.05,

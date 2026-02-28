@@ -1,0 +1,14 @@
+! ##############################################################################
+! Prop-Drive-07 [Linked from MWL-Drive-01]
+! Created: 06:16:06 25-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title = 'Propeller Propulsion (#9)'
+     Plimit_ds = 425.,
+     !          coll  latcyc lngcyc pedal  flap elevator aileron rudder pusher   hoverp gen amp
+     !          +up   +right +fwd   +noseR +dn  +noseUp  +right  +noseR +fwd     +up 
+     !T_DN(1,1)= 0.,   0.,     0.,   0.,    0.,  0.,      0.,     0.,    100.,    0.,    ! helicopter
+     !T_DN(1,2)= 0.,   0.,     0.,   0.,    0.,  0.,      0.,     0.,    100.,    0.,    ! airplane
+      T_DN(1,1)=13*0.,
+      T_DN(1,2)=13*0., 

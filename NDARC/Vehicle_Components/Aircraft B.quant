@@ -1,0 +1,33 @@
+     title='NASA Lift+Cruise Turboelectric (2018-Apr)',
+     DGW=6050.,SDGW=6050.,WMTO=6050.,nz_ult=4.,fWMTO=1.0,fSDGW=1.0,
+     fWE = 0.76,
+     altitude=6000.,SET_atmos='std', ! 6k reference for CW/s
+     FIX_drag=0,FIX_DL=0,
+     INPUT_geom=1, ! fixed geometry
+       kx=0.9,ky=0.6,kz=1.0,
+   ! configuration
+     nRotor=9, !Rotors 1-8 on main wing; 9 is pusher
+     nPropulsion=10, !Turboelectric=10 Battery=9
+     nEngineGroup=11, !Turboelectric=11 Battery=9
+     nTank = 2, !Turboelectric=2 Battery=1
+     nEngineModel=1, !Turboelectric=1 Battery=0
+     nMotorModel=2, !Turboelectric=2 Battery=1. Assuming one motor model works for both lift and cruise may be wrong.
+     nWing=1,
+     nTail=2, 
+     nBatteryModel=1, 
+     ncontrol=11,nstate_control=2, ! State 1 = helicopter, all rotors working; State 2 = airplane mode
+     !               1        2         3         4        5        6        7           8          9          10        11        12      13
+     IDENT_control='coll', 'latcyc', 'lngcyc', 'pedal', 'flap', 'elevator', 'aileron', 'rudder', 'pusher', 'hoverp', 'gen amp',
+     nVcont(6)=4,Vcont(1,6)=0.,80.,90.,200.,cont(1,6)=40.,40.,0.,0., ! flap schedule
+     nVcont(7)=4,Vcont(1,7)=0.,80.,90.,200.,cont(1,7)=40.,40.,0.,0., ! flaperon schedule
+     ! trim_state(3)='symm', trim_state(5)='hover',
+     trim_var(1,3)='pusher', !replace collective with pusher collective for x-force
+     mtrim(3)=4,trim_quant(4,3)='tank 1',trim_var(4,3)='gen amp', !Turboelectric in 'symm'
+     mtrim(5)=3,trim_quant(3,5)='tank 1',trim_var(3,5)='gen amp', !Turboelectric in 'hover' 
+     nstate_trim = 11,
+     IDENT_trim(11) = 'level_comp', !fixed pitch compound mode
+     mtrim(11)=4,
+     trim_quant(1,11)='force x', 'force z', 'moment y', 'tank 1',
+     trim_var(1,11) =  'pusher',    'coll',   'lngcyc', 'gen amp',!body pitch=fixed
+     !
+     SET_Vschedule=2, ! TAS

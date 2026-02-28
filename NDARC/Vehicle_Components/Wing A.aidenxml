@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="fd250db3-6643-48da-a240-48336a1995b8">
+  <name>Wing A</name>
+  <quant>Wing</quant>
+  <lastModified>5/8/18, 10:00 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

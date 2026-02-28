@@ -1,0 +1,10 @@
+! ##############################################################################
+! FWR-Drive-04 [Linked from MWL-Drive-01]
+! Created: 06:13:38 25-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='ILR Propulsion (#4)',
+     !          coll  latcyc lngcyc pedal  flap elevator aileron rudder pusher   hoverp gen amp
+     !          +up   +right +fwd   +noseR +dn  +noseUp  +right  +noseR +fwd     +up 
+     T_DN(1,1)= 100.,   50.,  100., +50.,   0.,      0.,     0.,    0.,    0.,      0.,     0.,    ! helicopter

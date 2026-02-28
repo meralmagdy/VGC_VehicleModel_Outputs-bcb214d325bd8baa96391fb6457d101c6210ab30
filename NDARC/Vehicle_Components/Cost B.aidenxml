@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="64e37777-f4b4-41b5-a8e9-652152f259df">
+  <name>Cost B</name>
+  <quant>Cost</quant>
+  <lastModified>4/24/18, 12:37 PM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseTE6.list</sourceFile>
+  <annotations/>
+</fragment>

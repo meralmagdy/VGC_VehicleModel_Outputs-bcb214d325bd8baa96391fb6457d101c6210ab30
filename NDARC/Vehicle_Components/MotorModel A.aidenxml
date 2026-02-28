@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="eeeab13e-eef6-4e61-a21f-e3c63c7d1c01">
+  <name>MotorModel A</name>
+  <quant>MotorModel</quant>
+  <lastModified>5/1/18, 1:17 PM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

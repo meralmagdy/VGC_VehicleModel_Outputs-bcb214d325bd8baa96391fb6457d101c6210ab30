@@ -1,0 +1,25 @@
+     title='Tiltwing Turboshaft Engine (#10)',
+     kPropulsion=10,kFuelTank=2,
+     nEngine=1,nEngine_main=1,
+     IDENT_engine='GEN1000',
+     KIND_xmsn=1,
+     Peng=920.,rating_to='IRP',
+   ! torque limit
+     SET_limit_es=1,fPlimit_es=1.0,
+   ! installation
+     eta_d=0.99,
+     Kffd=1.05,fPloss_inlet=.007,fPloss_ps=0.,
+     fPloss_exh=.02,fMF_auxair=.01,eta_auxair=.75,
+     fPloss_exh_IRon=.02,fMF_auxair_IRon=.01,eta_auxair_IRon=.75,
+   ! geometry
+     SET_geom=0,
+     SET_Swet=3,kSwet=0.9,
+     INPUT_incid=0,
+   ! drag
+     SET_drag=2,SET_Vdrag=2,
+     CD=0.0,CDV=0.0,
+   ! weight
+     fWpylon=0.004,fWair=.19,
+     Kwt0_exh=0., Kwt1_exh=.006,
+     MODEL_lub=2,
+     Plimit_es = 880.,

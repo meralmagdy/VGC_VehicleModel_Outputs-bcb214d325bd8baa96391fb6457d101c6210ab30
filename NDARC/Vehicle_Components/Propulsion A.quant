@@ -1,0 +1,18 @@
+     title='OLF Propulsion (#1)',
+   ! transmission
+     ngear=2,
+   ! losses
+     MODEL_Xloss=1,fPloss_xmsn=0.02,Pacc_0=0.,
+     Ploss_windage=0.0,Pacc_d=0.,Pacc_n=0.,fPacc_ECU=0.,fPacc_IRfan=0.,
+   ! geometry
+     SET_length=2,fLength_ds=1.000,
+   ! torque limit
+     Plimit_ds=120.,fPlimit_ds=1.,
+   ! weight
+     ngearbox=1,ndriveshaft=1,fShaft=.1,fTorque=.03,fPower=.03,
+   ! control
+     INPUT_DN=1,
+     !          coll  latcyc lngcyc pedal  flap elevator aileron rudder pusher   hoverp gen amp
+     !          +up   +right +fwd   +noseR +dn  +noseUp  +right  +noseR +fwd     +up 
+     T_DN(1,1)= 100.,  100., -100.,  +50.,  0.,      0.,     0.,    0.,    0.,      0.,     0.,     ! helicopter
+     T_DN(1,2)=   0.,    0.,    0.,    0.,  0.,      0.,     0.,    0.,    0.,      0.,     0.,     ! airplane

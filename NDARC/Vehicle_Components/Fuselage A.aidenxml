@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<fragment uuid="352eaa93-af00-4da6-be9d-a9ea6d3e85da">
+  <name>Fuselage A</name>
+  <quant>Fuselage</quant>
+  <lastModified>4/26/18, 7:56 AM</lastModified>
+  <hidden>false</hidden>
+  <sourceFile>lift-cruiseE6.list</sourceFile>
+  <annotations/>
+</fragment>

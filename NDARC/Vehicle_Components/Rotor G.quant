@@ -1,0 +1,10 @@
+! ##############################################################################
+! ORF-Rotor-07 [Linked from Copy of OLF-Rotor-01]
+! Created: 06:10:58 27-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Outer Right Forward Rotor (#7)',
+    rotate=-1,
+    kPropulsion = 7,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(7)=1.,xp_multi(7)=1.,xf_multi(7)=1., ! twin rotor perf

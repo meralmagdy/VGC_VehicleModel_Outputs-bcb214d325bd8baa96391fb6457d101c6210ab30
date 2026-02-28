@@ -1,0 +1,10 @@
+! ##############################################################################
+! MWR-Rotor-02 [Linked from MWL-Rotor-01]
+! Created: 09:48:47 24-Apr-2018
+! ##############################################################################
+
+! override or define new parameters here
+     title='Outer Left Rear Rotor (#2)',
+     rotate=-1,
+     kPropulsion = 2,
+     xh_multi=9*0.,xp_multi=9*0.,xf_multi=9*0.,xh_multi(2)=1.,xp_multi(2)=1.,xf_multi(2)=1.,xf_multi(1)=.65, ! twin rotor perf
